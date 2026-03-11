@@ -1,0 +1,51 @@
+body{
+    background-color: rgba(17, 17, 68, 0.926);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+div{
+    background-color: rgb(75, 75, 203);
+    padding: 10px ;
+    margin: 10px;
+    border-radius: 10px;
+    flex-grow: 1;
+}
+header{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding: 10px;
+    background-color: rgb(96, 96, 165);
+    flex-wrap: wrap;
+    flex-grow: 1;
+}
+form{
+    background-color: rgb(68, 68, 163);
+    padding: 10px ;
+    margin: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+form input{
+    background-color: rgb(44, 44, 117);
+    color: aliceblue;
+    border: none;
+    flex-basis: 200px;
+    flex-grow: 1;
+    padding:5px 6px;
+    margin: 5px;
+
+}
+button{
+    background-color: rgb(68, 68, 187);
+    flex-grow: 1;
+    padding:5px 6px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    flex-basis: 200px;
+}
